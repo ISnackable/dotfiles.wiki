@@ -13,10 +13,9 @@ If you notice that something is missing, please open an issue so I can add the d
 | `yay` | AUR helper | (explains itself) |
 | `xorg` | Display server | (explains itself) |
 | `awesome` (git `master` branch) | Window manager | (explains itself) |
-| `lightdm` | Display manager | (explains itself) |
+| `sddm` | Display manager | For Login screen |
 | `alacritty` | Terminal emulator | (explains itself) |
 | `neovim` | editor | (explains itself) |
-| `doom-emacs` | Org-editor | (explains itself) |
 | `tmux` | Multiplexer | (explains itself) |
 | `thundar` | File manager | (explains itself) |
 | `firefox` | Web browser | (explains itself) |
